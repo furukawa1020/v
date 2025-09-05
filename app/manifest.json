@@ -1,0 +1,9 @@
+{
+  "short_name": "sparkhub",
+  "name": "sparkhub PWA",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fff",
+  "description": "Offline-first PWA for sparkhub",
+  "icons": []
+}
